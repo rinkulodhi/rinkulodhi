@@ -109,7 +109,7 @@ An AI-powered customer support platform designed to manage customer queries, sup
 ## 02. ArtTokri – Online Art Marketplace
 
 <p align="center">
-<img src="assets/arttokri-dashboard.png" width="100%" alt="ArtTokri Dashboard"/>
+<img src="arttokri.png" width="100%" alt="ArtTokri Dashboard"/>
 </p>
 
 **Description**
