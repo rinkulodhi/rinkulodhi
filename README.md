@@ -137,7 +137,7 @@ An online art marketplace project designed to manage artwork, categories and mar
 ## 03. Smart Bricks – Real Estate Investment Platform
 
 <p align="center">
-<img src="assets/smart-bricks-dashboard.png" width="100%" alt="Smart Bricks Dashboard"/>
+<img src="ai_customer_support.jfif" width="100%" alt="Smart Bricks Dashboard"/>
 </p>
 
 **Description**
