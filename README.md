@@ -78,7 +78,7 @@ I'm a Python Backend Developer interested in building reliable, maintainable, an
 ## 01. AI-Powered Customer Support SaaS Platform
 
 <p align="center">
-<img src="assets/customer-support-dashboard.png" width="100%" alt="Customer Support Dashboard"/>
+<img src="ai_customer_support.jfif" width="100%" alt="Customer Support Dashboard"/>
 </p>
 
 **Description**
@@ -137,7 +137,7 @@ An online art marketplace project designed to manage artwork, categories and mar
 ## 03. Smart Bricks – Real Estate Investment Platform
 
 <p align="center">
-<img src="ai_customer_support.jfif" width="100%" alt="Smart Bricks Dashboard"/>
+<img src="smart-bricks.png" width="100%" alt="Smart Bricks Dashboard"/>
 </p>
 
 **Description**
